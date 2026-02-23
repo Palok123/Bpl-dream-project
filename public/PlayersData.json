@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Virat Kohli",
+    "country": "India",
+    "role": "Right-hand Batsman",
+    "price": 1500000,
+    "rating": 9.7,
+    "image": "https://i.ibb.co.com/XxLJTDR5/Virat-century.webp"
+  },
+  {
+    "name": "Rohit Sharma",
+    "country": "India",
+    "role": "Right-hand Opening Batsman",
+    "price": 1450000,
+    "rating": 9.5,
+    "image": "https://i.ibb.co.com/8gtxMvBY/6a008db0-2b4e-11f0-8f8e-479aa3cc788f.jpg"
+  },
+  {
+    "name": "Hardik Pandya",
+    "country": "India",
+    "role": "Right-hand Batsman",
+    "price": 1400000,
+    "rating": 9.0,
+    "image": "https://i.ibb.co.com/zHX0D8yc/eb2df1cd88d871579f0ed0519a1a8de2.jpg"
+  },
+  {
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "role": "Right-arm Fast Bowler",
+    "price": 1350000,
+    "rating": 9.6,
+    "image": "https://i.ibb.co.com/NnF5kC22/download.jpg"
+  },
+  {
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "role": "Right-hand Top-order Batsman",
+    "price": 1450000,
+    "rating": 9.4,
+    "image": "https://i.ibb.co.com/HpHRzFPH/download-1.jpg"
+  },
+  {
+    "name": "Devon Conway",
+    "country": "New Zealand",
+    "role": "Left-hand Batsman",
+    "price": 1300000,
+    "rating": 9.1,
+    "image": "https://i.ibb.co.com/602tnW5x/download-2.jpg"
+  },
+  {
+    "name": "Trent Boult",
+    "country": "New Zealand",
+    "role": "Left-arm Fast Bowler",
+    "price": 1400000,
+    "rating": 9.3,
+    "image": "https://i.ibb.co.com/Vprkp1Lb/download-3.jpg"
+  },
+  {
+    "name": "Mitchell Santner",
+    "country": "New Zealand",
+    "role": "Left-hand Batsman",
+    "price": 1250000,
+    "rating": 8.8,
+    "image": "https://i.ibb.co.com/x8g7Ny2Q/download-4.jpg"
+  },
+  {
+    "name": "David Warner",
+    "country": "Australia",
+    "role": "Left-hand Opening Batsman",
+    "price": 1450000,
+    "rating": 9.4,
+    "image": "https://i.ibb.co.com/cKrVWKmM/download-5.jpg"
+  },
+  {
+    "name": "Steve Smith",
+    "country": "Australia",
+    "role": "Right-hand Batsman",
+    "price": 1400000,
+    "rating": 9.3,
+    "image": "https://i.ibb.co.com/MDkPjbFp/download-6.jpg"
+  },
+  {
+    "name": "Glenn Maxwell",
+    "country": "Australia",
+    "role": "Right-hand Batsman",
+    "price": 1450000,
+    "rating": 9.2,
+    "image": "https://i.ibb.co.com/cSbJ1BhV/download-7.jpg"
+  },
+  {
+    "name": "Mitchell Starc",
+    "country": "Australia",
+    "role": "Left-arm Fast Bowler",
+    "price": 1500000,
+    "rating": 9.5,
+    "image": "https://i.ibb.co.com/6J7V6KJz/download-8.jpg"
+  }
+]
